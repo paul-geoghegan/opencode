@@ -27,6 +27,8 @@ export const registry = {
     'Let Code Mode scripts call the OpenCode HTTP API with fetch("opencode:///api/..."), in-process and already signed in, with calls checked as the equivalent opencode api shell command. On by default in local and dev builds and unavailable in releases.',
   mcp_resilience:
     "Keep MCP tools available through dropped connections and reconnect on demand, using saved tool listings during startup.",
+  chat_status_announcements:
+    "Announce chat response activity, actionable waits, queue actions and completion to screen readers.",
   mcp_skills:
     "Load skills from MCP servers that offer them (the io.modelcontextprotocol/skills extension), named <server>:<skill>.",
   compaction_jobs:
@@ -41,7 +43,7 @@ export const registry = {
 export type Key = keyof typeof registry
 
 /** Flags the server reports to clients at `GET /api/experimental/flag`, so they can adapt their UI. */
-export const ui: readonly Key[] = ["full_codemode"]
+export const ui: readonly Key[] = ["full_codemode", "chat_status_announcements"]
 
 export const optInOnly: ReadonlySet<Key> = new Set(["todo"])
 

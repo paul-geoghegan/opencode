@@ -2854,6 +2854,7 @@ export type ConfigEntry =
           project_overlay?: boolean
           opencode_api?: boolean
           mcp_resilience?: boolean
+          chat_status_announcements?: boolean
           mcp_skills?: boolean
           compaction_jobs?: boolean
           sqlite_fts?: boolean
